@@ -1,9 +1,9 @@
 cask "mcpsh" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.1"
-  sha256 arm:   "f22162915873ae32cfad393b8f29beba5fd26dfdb05d348c703fdcd3ceef63f8",
-         intel: "b0fe5c4facc02537a50a2568ee1730652991dae104378bca2d924194aaf402c9"
+  version "0.1.2"
+  sha256 arm:   "c98f7e0b7a16118e9401592e04c1e1c6c1e67c97a1d403392954378427ee1c73",
+         intel: "737a7cd60d04190e396dbf647f0a56fda0922c13594ac314424a06004cdaed04"
 
   url "https://github.com/davidemaggi/mcpsh/releases/download/v#{version}/mcpsh_#{version}_darwin_#{arch}.tar.gz"
   name "mcpsh"
